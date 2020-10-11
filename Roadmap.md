@@ -1,6 +1,6 @@
 # Roadmap
 
-Some ideas [new-feature-ideas] might be considered valuable to put in the roadmap.
+Some (ideas)[new-feature-ideas] might be considered valuable to put in the roadmap.
 
 ## Bugs
 
