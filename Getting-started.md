@@ -31,3 +31,4 @@ cargo run
 1. Install WSL2/WSL: https://docs.microsoft.com/en-us/windows/wsl/install-win10
 2. Set up an X Server for Windows: https://techcommunity.microsoft.com/t5/windows-dev-appconsult/running-wsl-gui-apps-on-windows-10/ba-p/1493242
 3. Proceed as per Linux section
+4. Optionally: [install](https://docs.microsoft.com/en-us/windows/terminal/get-started) Windows Terminal, [change default shell to WSL/WSL2](https://superuser.com/questions/1456511/is-there-a-way-to-change-the-default-shell-in-windows-terminal), and [set default color scheme](https://docs.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes).
