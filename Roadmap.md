@@ -4,8 +4,6 @@ Some [ideas](new-feature-ideas) might be considered valuable to put in the roadm
 
 ## Bugs
 
-* when snake eats obstacle, new segment is appended in an arbitrary way as first free segment next to just moved snake end; it should to segment which is exactly the same as previous end location
-
 ## Rust features to use (and learn)
 
 * integration (performance?) tests
