@@ -1,3 +1,9 @@
+## 0.1.2
+
+## Features
+
+* Minor gameplay fixes: colouring snake head segment, generating random obstacles and only when snake eats.
+
 ## 0.1.1
 
 ### Fixed bugs
