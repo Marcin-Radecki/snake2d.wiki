@@ -1,3 +1,9 @@
+## 0.2.0
+
+## Features
+
+* Now obstacles have associated points with them - and colours on display. 
+
 ## 0.1.2
 
 ## Features
