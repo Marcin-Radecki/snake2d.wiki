@@ -9,6 +9,7 @@ Some [ideas](new-feature-ideas) might be considered valuable to put in the roadm
 * integration (performance?) tests
 * comment codebase for rustdoc
 * implement ideas from Udemy rust https://www.udemy.com/course/rust-building-reusable-code-with-rust-from-scratch/
+* rust linter
 
 ## Game features
 
