@@ -21,15 +21,16 @@ Some [ideas](new-feature-ideas) might be considered valuable to put in the roadm
 
 ### Better obstacles
 
-* there should be different kinds of an obstacle, differed in graphics and in score
+* ~there should be different kinds of an obstacle, differed in graphics and in score~ (done in 0.3.0)
 * gameplay logic to generating should better - some research should be done for this; perhaps generate just a few obstacles, not constant number; also generate them only when sneak has eaten sth
 
 ### Better graphics and gameplay
 
-* ~use textures for obstacles and snake segments~
+* ~use textures for obstacles and snake segments~ (done in 0.3.0)
 * add sounds and background music
 * add background image
 * border should be draw around
+* texture images should be better looking
 
 ### Better logic 
 
