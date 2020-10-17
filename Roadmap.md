@@ -26,7 +26,7 @@ Some [ideas](new-feature-ideas) might be considered valuable to put in the roadm
 
 ### Better graphics and gameplay
 
-* use textures for obstacles and snake segments
+* ~use textures for obstacles and snake segments~
 * add sounds and background music
 * add background image
 * border should be draw around
