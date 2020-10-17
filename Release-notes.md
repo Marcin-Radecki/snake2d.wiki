@@ -1,12 +1,18 @@
+## 0.3.0
+
+### Features
+
+* better graphics - now using textures for obstacles
+
 ## 0.2.0
 
-## Features
+### Features
 
 * Now obstacles have associated points with them - and colours on display. 
 
 ## 0.1.2
 
-## Features
+### Features
 
 * Minor gameplay fixes: colouring snake head segment, generating random obstacles and only when snake eats.
 
