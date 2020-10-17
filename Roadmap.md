@@ -35,3 +35,7 @@ Some [ideas](new-feature-ideas) might be considered valuable to put in the roadm
 
 * game should not panic when wall was hit or snake hit itself
 * there should be some walls in the game board
+
+### Maintenance
+
+* add some logger, as now all messages are just println`d
