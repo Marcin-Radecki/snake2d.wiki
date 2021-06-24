@@ -39,4 +39,4 @@ Some [ideas](new-feature-ideas) might be considered valuable to put in the roadm
 
 ### Maintenance
 
-* add some logger, as now all messages are just println`d
+* add some logger, as now all messages are just println`d (use https://github.com/drakulix/simplelog.rs)
